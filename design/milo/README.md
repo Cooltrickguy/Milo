@@ -57,3 +57,12 @@ About 5.5 heads tall. The head is drawn large so the face and goggles read in ve
 ## Milo B (Episode 2)
 
 Same design as Milo A. Only wear changes: dust on the coat and boots, a frayed coat hem, deeper eye bags and light stubble.
+
+## Renders (Higgsfield, v1)
+
+Polished renders made with Higgsfield (Seedream 5.5), using the vector turnaround and expression heads as reference images.
+
+- `renders/turnaround-v1.jpg`: front, 3/4, side and back.
+- `renders/expressions-v1.jpg`: full-body reference and eight expressions.
+
+The renders came out as a stylized 3D look rather than flat cel shading. Known drift: some expression panels lose the crack in his right lens, and the compass in the "reading the compass" panel is plain brass instead of cyan and gold. Treat the vector sheet as the source of truth for those details.
