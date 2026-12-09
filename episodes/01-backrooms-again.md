@@ -8,7 +8,7 @@
 
 Milo returns to the Backrooms and finds the corridor repeating. A mark he made moments earlier appears old and cracked. His compass indicates a time loop. A door bearing his name opens onto the same hallway, where a second Milo is waiting.
 
-**Episode 1 pays off the mystery by showing the second Milo.** Episode 2 will explore which Milo has been in the loop longer.
+**Episode 1 pays off the mystery by showing the second Milo.** Episode 2 follows the second Milo as a later pass who has experienced more loops, and takes both Milos deeper into the Backrooms rather than out.
 
 ## Voice direction
 

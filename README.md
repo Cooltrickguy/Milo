@@ -12,9 +12,10 @@ Milo is a Shorts-first animated **What If** series led by Milo Rift, a timeline 
 
 ## First pilot
 
-**Episode 1: “Backrooms Again”** introduces a repeating hallway and ends by revealing a second Milo. The second Milo says, “You’re late.” Episode 2 will explore which Milo has been in the loop longer.
+**Episode 1: “Backrooms Again”** introduces a repeating hallway and ends by revealing a second Milo. The second Milo says, “You’re late.” Episode 2 follows the more experienced future Milo and takes them deeper into the Backrooms.
 
 ## Project notes
 
 - [Series voice and visual guide](docs/series-bible.md)
 - [Episode 1 pilot script and storyboard](episodes/01-backrooms-again.md)
+- [Episode 2 brainstorm](episodes/02-you-havent-yet-brainstorm.md)
