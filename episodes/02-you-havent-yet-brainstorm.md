@@ -21,7 +21,7 @@ Can the two versions of Milo use what they know together to reach somewhere the 
 3. **Compare the compasses.** Both needles point toward the other Milo. Bring the two compasses together beside one of the old marks; their needles synchronize and reveal a seam in the wall. This is a proposed story rule to test while scripting.
 4. **Reveal a route downward.** The seam opens into a narrow stairwell. The lighting, sound, and surfaces shift so the new area feels distinct while still belonging to the Backrooms.
 5. **End on the choice to descend.** Milo checks whether this is the exit. It is not. After a tired sigh, the two versions head downstairs.
-6. **Reveal the scale.** The stairwell opens onto a vast, layered complex of yellow corridors and landings, stacked into the distance. Their repeating hallway was only one small loop inside a much larger Backrooms system. There is no exit in sight.
+6. **Reveal a different kind of space.** The stairwell opens into a vast, abstract layer between loops. Fragments of the yellow hallway—wall sections, lights, the chair—hang at different angles in the darkness, each frozen at a different moment. The repeating corridor is only one piece of a much larger system. There is no exit in sight. **“The Between”** is a working name for this space, not a locked canon term.
 
 ## Sample exchange
 
@@ -36,9 +36,10 @@ Can the two versions of Milo use what they know together to reach somewhere the 
 - Use the older Milo's accurate prediction and the repeated wall marks to explain his history without a long speech.
 - Give the compass synchronization a readable visual cause and effect: two needles move independently, align, then light the wall seam.
 - Preserve a little silence before the stairwell reveal. Let Milo's sigh land before they descend.
-- Make the reveal one clear, strong vertical composition: the two Milos at the stairwell mouth, with stacked corridors and lights falling away below them. Use scale and depth rather than a flurry of new details.
+- Make the reveal one clear, strong vertical composition: the two Milos at the stairwell mouth, looking into suspended hallway fragments that recede into darkness. Use scale and depth rather than a flurry of new details.
+- Give the abstract space one readable animation rule: the fragments stay frozen until the compass ticks; then they shift once and lock into place again. This keeps the motion purposeful and gives the audience a rule to notice.
 - Avoid adding a joke to every line; use their shared mannerisms and the contrast in how tired each one is.
 
 ## Direction for the next draft
 
-The stairwell reveals that the Backrooms are much larger than the hallway loop. The next episode can explore a specific rule or danger in the deeper complex.
+The stairwell reveals that the Backrooms extend beyond the hallway loop into a larger, abstract layer. The next episode can explore why these fragments are suspended there and what changes when they move.
