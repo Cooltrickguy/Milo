@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" role="img" aria-label="Rift portal"><title>Rift portal</title><defs>
+<radialGradient id="lensGlow" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#D8FFFF"/><stop offset="0.55" stop-color="#3FF0FF"/>
+<stop offset="1" stop-color="#0A7C8C"/></radialGradient>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#3FF0FF" stop-opacity="0.55"/><stop offset="1" stop-color="#3FF0FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="compassFace" cx="45%" cy="40%" r="60%">
+<stop offset="0" stop-color="#C9FBFF"/><stop offset="0.5" stop-color="#2FE2F2"/><stop offset="1" stop-color="#0B6F80"/></radialGradient>
+<clipPath id="cmpClip"><circle cx="100" cy="100" r="78"/></clipPath>
+<radialGradient id="portal" cx="50%" cy="50%" r="50%">
+<stop offset="0" stop-color="#E6FFFF"/><stop offset="0.35" stop-color="#3FF0FF"/>
+<stop offset="0.75" stop-color="#0E6FA8"/><stop offset="1" stop-color="#0B1530" stop-opacity="0"/></radialGradient>
+</defs><ellipse cx="100" cy="130" rx="92" ry="122" fill="url(#portal)"/><ellipse cx="100" cy="130" rx="80" ry="110" fill="none" stroke="#E6FFFF" stroke-width="5" stroke-dasharray="96 40" transform="rotate(0 100 130)" opacity="0.9"/><ellipse cx="100" cy="130" rx="62" ry="88" fill="none" stroke="#E6FFFF" stroke-width="4" stroke-dasharray="74 31" transform="rotate(33 100 130)" opacity="0.8"/><ellipse cx="100" cy="130" rx="44" ry="64" fill="none" stroke="#E6FFFF" stroke-width="3" stroke-dasharray="53 22" transform="rotate(66 100 130)" opacity="0.7"/><ellipse cx="100" cy="130" rx="26" ry="40" fill="none" stroke="#E6FFFF" stroke-width="3" stroke-dasharray="31 13" transform="rotate(99 100 130)" opacity="0.6"/><circle cx="30" cy="40" r="3" fill="#3FF0FF"/><circle cx="176" cy="70" r="3" fill="#3FF0FF"/><circle cx="20" cy="210" r="3" fill="#3FF0FF"/><circle cx="180" cy="220" r="3" fill="#3FF0FF"/><circle cx="100" cy="8" r="3" fill="#3FF0FF"/></svg>

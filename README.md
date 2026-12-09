@@ -17,5 +17,6 @@ Milo is a Shorts-first animated **What If** series led by Milo Rift, a timeline 
 ## Project notes
 
 - [Series voice and visual guide](docs/series-bible.md)
+- [Milo character design v1](design/milo/README.md)
 - [Episode 1 pilot script and storyboard](episodes/01-backrooms-again.md)
 - [Episode 2 brainstorm](episodes/02-you-havent-yet-brainstorm.md)
